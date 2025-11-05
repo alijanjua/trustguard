@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trust Guard Consulting - Contact Us</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="logo">
+    <img src="logo.jpg" alt="Trust Guard Consulting Logo" class="logo-img">
+    </div>
+    <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+    <ul class="nav-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Our Services</a></li>
+      <li><a href="clients.html">Our Clients</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h1>Contact Us</h1>
+    <p>Have questions or need more information about our services? Fill out the form below or reach us directly through the following contact details.</p>
+    <div class="contact-container">
+      <!-- Contact Form -->
+      <div class="contact-form-section">
+        <form id="contactForm" novalidate>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="contact-info-section">
+        <p><strong>Address:</strong> 1234 Security Ave, Suite 100<br>Islamabad, Pakistan</p>
+        <p><strong>Phone:</strong> <a href="tel:+12345678900">+1 (234) 567-8900</a></p>
+        <p><strong>Email:</strong> <a href="mailto:info@trustguard.com">info@trustguard.com</a></p>
+        <!-- Google Map Embed (Placeholder) -->
+        <div class="map-container">
+          <iframe src="https://maps.google.com/maps?q=Islamabad%2C+Pakistan&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Trust Guard Consulting. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
